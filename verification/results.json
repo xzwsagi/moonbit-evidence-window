@@ -1,0 +1,21 @@
+{
+  "scope": "typed core only; JSON and CLI not implemented",
+  "backend": "default (wasm in generated build output)",
+  "commands": [
+    {
+      "command": "moon version",
+      "exit_code": 0,
+      "log": "version.log"
+    },
+    {
+      "command": "moon check --frozen --deny-warn",
+      "exit_code": 0,
+      "log": "check.log"
+    },
+    {
+      "command": "moon test --frozen --deny-warn",
+      "exit_code": 0,
+      "log": "test.log"
+    }
+  ]
+}
