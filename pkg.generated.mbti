@@ -1,0 +1,51 @@
+// Generated file, DON'T EDIT IT
+package "evidence-window/core"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn evaluate(Binding, String, Int32, Evidence?, Waiver?) -> Decision
+
+pub fn parse_utc(String) -> Int64?
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Binding {
+  artifact_id : String
+  artifact_version : String
+  criterion_id : String
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Decision {
+  verdict : String
+  code : String
+  exit_code : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Evidence {
+  id : String
+  binding : Binding
+  observed_at : String
+  passed : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Waiver {
+  id : String
+  evidence_id : String
+  binding : Binding
+  valid_from : String
+  expires_at : String
+  owner : String
+  reason : String
+}
+
+// Type aliases
+
+// Traits
